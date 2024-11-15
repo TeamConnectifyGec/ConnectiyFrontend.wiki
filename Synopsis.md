@@ -49,4 +49,4 @@ Alex Pereira \| 22B-CO-006 \|
 [<u>alexpereira1781@gmail.com</u>](mailto:alexpereira1781@gmail.com)
 
 Back-End Developer : Divyam Redkar \| 22B-CO-015 \|
-[<u>redkardivyam@gmail.com</u>](mailto:divyamredkar@gmail.com)
+[<u>redkardivyam@gmail.com</u>](mailto:redkardivyam@gmail.com)
